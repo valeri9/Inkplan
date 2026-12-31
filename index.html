@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkplan</title>
+<style>
+:root { color-scheme: light dark; --ink: #1d2433; --soft: #566079; --paper: #fdfdfb; --line: #d9deea; --blue: #2340c7; }
+@media (prefers-color-scheme: dark) { :root { --ink: #e8ebf4; --soft: #a5aec6; --paper: #151926; --line: #333b52; --blue: #9db0ff; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+.name { display: flex; align-items: center; gap: .6rem; font-weight: 600; color: var(--blue); }
+.name svg { width: 2.25rem; height: 2.25rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 1.25rem 0 .25rem; }
+h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.25rem 0 .5rem; }
+p, ul { margin: .5rem 0; } ul { padding-left: 1.25rem; } li { margin: .35rem 0; }
+.date { color: var(--soft); }
+.short { border: 1px solid var(--line); border-radius: .75rem; padding: .75rem 1.25rem; margin: 1.5rem 0; }
+a { color: var(--blue); }
+a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<div class="name"><svg viewBox="-31 -31 62 62" aria-hidden="true"><path fill="currentColor" d="M7.57,-9.55C2.71,-4.31 -1.35,1.58 -4.66,8.11C-6.87,5.25 -9.47,2.92 -12.44,1.14C-14.13,0.12 -16.33,0.67 -17.34,2.36C-18.36,4.05 -17.81,6.25 -16.12,7.26C-12.52,9.42 -9.62,12.68 -7.39,17.14C-6.03,19.87 -2.09,19.74 -0.91,16.92C2.33,9.21 6.52,2.39 11.80,-3.54C10.64,-5.66 9.18,-7.61 7.57,-9.55C11.30,-13.60 15.51,-17.27 20.21,-20.56C21.83,-21.70 24.05,-21.30 25.18,-19.69C26.32,-18.07 25.92,-15.85 24.31,-14.72C19.59,-11.41 15.42,-7.70 11.80,-3.54C13.20,-1.06 14.19,1.65 14.55,4.84L14.70,7.56C14.70,18.69 5.67,27.72 -5.46,27.72C-16.59,27.72 -25.62,18.69 -25.62,7.56C-25.62,-7.56 -12.52,-12.18 -5.46,-27.72C-1.84,-19.76 3.36,-14.66 7.57,-9.55Z"/></svg>Inkplan</div>
+<h1>A planner for weeks that don't go as planned</h1>
+<p>Loose goals for the week, month and year, a small version for bad days, and an easy way back after a break.</p>
+<p><a href="privacy/">Privacy policy</a></p>
+</main>
+</body>
+</html>
