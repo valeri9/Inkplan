@@ -25,8 +25,8 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <main>
 <div class="name"><svg viewBox="-31 -31 62 62" aria-hidden="true"><path fill="currentColor" d="M7.57,-9.55C2.71,-4.31 -1.35,1.58 -4.66,8.11C-6.87,5.25 -9.47,2.92 -12.44,1.14C-14.13,0.12 -16.33,0.67 -17.34,2.36C-18.36,4.05 -17.81,6.25 -16.12,7.26C-12.52,9.42 -9.62,12.68 -7.39,17.14C-6.03,19.87 -2.09,19.74 -0.91,16.92C2.33,9.21 6.52,2.39 11.80,-3.54C10.64,-5.66 9.18,-7.61 7.57,-9.55C11.30,-13.60 15.51,-17.27 20.21,-20.56C21.83,-21.70 24.05,-21.30 25.18,-19.69C26.32,-18.07 25.92,-15.85 24.31,-14.72C19.59,-11.41 15.42,-7.70 11.80,-3.54C13.20,-1.06 14.19,1.65 14.55,4.84L14.70,7.56C14.70,18.69 5.67,27.72 -5.46,27.72C-16.59,27.72 -25.62,18.69 -25.62,7.56C-25.62,-7.56 -12.52,-12.18 -5.46,-27.72C-1.84,-19.76 3.36,-14.66 7.57,-9.55Z"/></svg>Inkplan</div>
 <h1>Privacy policy</h1>
-<p class="date">Last changed: 31 December 2026</p>
-<p>This policy is for Inkplan, the planner app for Android and Mac made by the developer shown on its Google Play page ("we"). It explains what the app keeps, what can leave your device and how you delete it.</p>
+<p class="date">Last changed: 1 January 2027</p>
+<p>This policy is for Inkplan, the planner app for Android and Mac made by the developer shown on its Google Play page ("we"). It explains what the app keeps, what can leave your device and how you delete it. Inkplan is for people aged 13 and over. There is a short part <a href="#age">for teenagers and parents</a> below.</p>
 
 <div class="short">
 <p><strong>In short</strong></p>
@@ -43,6 +43,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <li>What you write and tick: goals, tasks, projects, events, reminders, lists, notes, handwriting, rewards and a nickname if you add one.</li>
 <li>Mood and sleep, only if you turn these parts on and fill them in. This can say something about your health, so the app never sends it to Claude. Mood is never on a widget, and a widget can only show whether you wrote down your sleep, not the times.</li>
 <li>Your settings, and a short technical list of the last errors, without anything you wrote.</li>
+<li>If you open "Connect Claude", the app asks what year you were born. It doesn't keep the year. It keeps only whether you can use Claude, and the year in which you answered, so that it can ask again when you are older.</li>
 </ul>
 <p>We have no server for this app, so none of this reaches us.</p>
 
@@ -59,8 +60,8 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <ul>
 <li><strong>Backup.</strong> A file locked with a password that only you know, saved where you choose, for example in Google Drive. We can't open it, and we can't recover the password.</li>
 <li><strong>Your own Mac.</strong> If you connect your phone and your Mac, your planner goes directly between the two, with mood and sleep if you use them and the calendar events you chose to see. It is encrypted with a pairing code. The connection uses Tailscale, a separate service with <a href="https://tailscale.com/privacy-policy">its own privacy policy</a>.</li>
-<li><strong>Claude, an AI service by Anthropic.</strong> It is off until you add your own API key. When you tap a button to ask, the app sends Anthropic the goal you ask about: its name, how often you want to do it, its small version and your description. If you wrote notes about what you did for that goal, it can send the last few too. The app shows them first, and you can untick them. If you ask for help with choosing goals, it sends the wish and the answers you type. It never sends your mood, sleep, events, calendar or other goals. Anthropic is in the United States and handles this under <a href="https://www.anthropic.com/legal/privacy">its own privacy policy</a> and your agreement with it. Your key is kept in your device's secure storage.</li>
-<li><strong>Problem reports.</strong> If you tap "Report a problem", you write the message, see the technical details that are added, and choose the app that sends it. Nothing is sent by itself.</li>
+<li><strong>Claude, an AI service by Anthropic.</strong> It is only for adults, and it is off until you answer the question about your age and add your own API key. When you tap a button to ask, the app sends Anthropic the goal you ask about: its name, how often you want to do it, its small version and your description. If you wrote notes about what you did for that goal, it can send the last few too. The app shows them first, and you can untick them. If you ask for help with choosing goals, it sends the wish and the answers you type. It never sends your mood, sleep, events, calendar or other goals. Anthropic is in the United States and handles this under <a href="https://www.anthropic.com/legal/privacy">its own privacy policy</a> and your agreement with it. Your key is kept in your device's secure storage.</li>
+<li><strong>Problem reports.</strong> If you tap "Report a problem", you write the message, see the technical details that are added, and choose the app that sends it. Nothing is sent by itself. Please leave out your name, address and other private things.</li>
 </ul>
 <p>Google Play may show us general numbers and crash reports about the app, depending on the settings of your phone. Google handles these under <a href="https://policies.google.com/privacy">its own privacy policy</a>.</p>
 
@@ -75,14 +76,17 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <h2>Your rights</h2>
 <p>Data protection law, such as the GDPR in the European Union, lets you ask what someone holds about you, and have it corrected, deleted or handed over. For your planner you can do this yourself, because only you have it. For messages you sent us, write to us. You can also complain to the data protection authority of your country. In Bulgaria that is the <a href="https://cpdp.bg/en/">Commission for Personal Data Protection</a>.</p>
 
-<h2>Children</h2>
-<p>Inkplan is made for adults and isn't meant for children.</p>
+<h2 id="age">Age, teenagers and parents</h2>
+<p>Inkplan is for people aged 13 and over. It isn't meant for younger children.</p>
+<p><strong>If you're under 18:</strong> what you write in Inkplan stays on your phone or computer, and the people who made the app can't read it. Ask a parent before you connect something, such as a calendar or a Mac.</p>
+<p><strong>For parents:</strong> the app works the same for everyone and asks about age only before connecting Claude. We don't get anyone's planner, name or age from the app. There are no ads, no purchases and no chat with other people in it, and it doesn't ask for the location. Claude can't be connected by anyone whose answer shows that they may be under 18.</p>
+<p>If your child wrote to us and you want the message deleted, write to us and we delete it.</p>
 
 <h2>Changes</h2>
 <p>If the app starts to handle data in another way, for example when accounts are added, we change this page and the date at the top before that version comes out, and tell you in the app.</p>
 
 <h2>Contact</h2>
-<p>Questions about privacy: <a href="https://github.com/valeri9/Inkplan/issues">write to us on GitHub</a>. Everyone can read what you write there, so please leave out anything private.</p>
+<p>Questions about privacy: <a href="https://github.com/valeri9/Inkplan/issues">write to us on GitHub</a>. Everyone can read what you write there, so please leave out anything private. If you're under 18, you can ask a parent to write for you.</p>
 </main>
 </body>
 </html>
