@@ -41,9 +41,8 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <h2>What the app keeps on your device</h2>
 <ul>
 <li>What you write and tick: goals, tasks, projects, events, reminders, lists, notes, handwriting, rewards and a nickname if you add one.</li>
-<li>Mood and sleep, only if you turn these parts on and fill them in. This can say something about your health, so the app never sends it to Claude. Mood is never on a widget, and a widget can only show whether you wrote down your sleep, not the times.</li>
+<li>Mood and sleep, only if you turn these parts on and fill them in. This can say something about your health, so it stays on your device and in your own locked backup. A widget can only show whether you wrote down your mood and your sleep, never your answer or the times.</li>
 <li>Your settings, and a short technical list of the last errors, without anything you wrote.</li>
-<li>If you open "Connect Claude", the app asks what year you were born. It doesn't keep the year. It keeps only whether you can use Claude, and the year in which you answered, so that it can ask again when you are older.</li>
 </ul>
 <p>We have no server for this app, so none of this reaches us.</p>
 
@@ -51,7 +50,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <p>All of these are optional. You can say no, or turn them off later in your phone's settings.</p>
 <ul>
 <li><strong>Calendar:</strong> to show the calendars you pick on the month page. If you choose a calendar for your own events, the app adds and changes its events there. Your calendar service, for example Google, then handles them under its own policy.</li>
-<li><strong>Usage access:</strong> to suggest when you slept. The app reads only when your phone was locked and unlocked in the evening, night and morning. It doesn't look at which apps you use, and it saves only the sleep times you confirm.</li>
+<li><strong>Usage access:</strong> to work out when you went to bed and got up. It is off until you turn it on, and you can turn it off again on the sleep page or in Settings. While it is on, and you open the sleep page or Settings, the app looks only at when your phone was switched off or unlocked and when its screen went on or off, from the evening to the next afternoon. It doesn't look at which apps you use, and it saves nothing until you press Save. Then it keeps the times you confirmed and the times it had worked out, so that it can learn from your corrections.</li>
 <li><strong>Notifications and alarms:</strong> to remind you at the time you set.</li>
 <li><strong>Fingerprint or PIN:</strong> to lock the app. Your phone does the check, and the app only learns whether it worked.</li>
 </ul>
@@ -59,18 +58,16 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <h2>What can leave your device, if you choose it</h2>
 <ul>
 <li><strong>Backup.</strong> A file locked with a password that only you know, saved where you choose, for example in Google Drive. We can't open it, and we can't recover the password.</li>
-<li><strong>Your own Mac.</strong> If you connect your phone and your Mac, your planner goes directly between the two, with mood and sleep if you use them and the calendar events you chose to see. It is encrypted with a pairing code. The connection uses Tailscale, a separate service with <a href="https://tailscale.com/privacy-policy">its own privacy policy</a>.</li>
-<li><strong>Claude, an AI service by Anthropic.</strong> It is only for adults, and it is off until you answer the question about your age and add your own API key. When you tap a button to ask, the app sends Anthropic the goal you ask about: its name, how often you want to do it, its small version and your description. If you wrote notes about what you did for that goal, it can send the last few too. The app shows them first, and you can untick them. If you ask for help with choosing goals, it sends the wish and the answers you type. It never sends your mood, sleep, events, calendar or other goals. Anthropic is in the United States and handles this under <a href="https://www.anthropic.com/legal/privacy">its own privacy policy</a> and your agreement with it. Your key is kept in your device's secure storage.</li>
 <li><strong>Problem reports.</strong> If you tap "Report a problem", you write the message, see the technical details that are added, and choose the app that sends it. Nothing is sent by itself. Please leave out your name, address and other private things.</li>
 </ul>
 <p>Google Play may show us general numbers and crash reports about the app, depending on the settings of your phone. Google handles these under <a href="https://policies.google.com/privacy">its own privacy policy</a>.</p>
 
 <h2>How it is protected</h2>
-<p>On the phone, the planner is in the app's private storage, where other apps can't read it, and it is kept out of Android's automatic cloud backup. When you move to a new phone directly, Android can copy it to the new one. On a Mac, it is a file in your own user folder. Backups and the connection to your Mac are encrypted, and questions to Claude go over HTTPS.</p>
+<p>On the phone, the planner is in the app's private storage, where other apps can't read it, and it is kept out of Android's automatic cloud backup. When you move to a new phone directly, Android can copy it to the new one. On a Mac, it is a file in your own user folder. Backups are encrypted. The Android app has no permission to use the internet.</p>
 
 <h2>How long it is kept and how to delete it</h2>
-<p>Your planner stays on your device until you delete it. When you delete a single note, task, event or list in the app, its text is removed from the app's own file soon after. Until then you can undo it. Only an empty mark with technical details, such as the day, stays, so that your other device learns that it was deleted. When you remove a goal, it stays with its history under "Removed goals", so you can bring it back. To remove everything on the phone, clear the app's storage in your phone's settings or uninstall Inkplan. On a Mac, disconnect Claude in the settings if you use it, quit the app and delete the folder "Planner" in Library, Application Support.</p>
-<p>Copies you made yourself stay until you delete them: backup files, events in your calendar and the planner on your other device. We have nothing to delete, because we never get your planner.</p>
+<p>Your planner stays on your device until you delete it. When you delete a single note, task, event or list in the app, its text is removed from the app's own file soon after. Until then you can undo it. Only an empty mark with technical details, such as the day, stays. When you remove a goal, it stays with its history under "Removed goals", so you can bring it back. To remove everything on the phone, clear the app's storage in your phone's settings or uninstall Inkplan. On a Mac, quit the app and delete the folder "Planner" in Library, Application Support.</p>
+<p>Copies you made yourself stay until you delete them: backup files and events in your calendar. The phone and the Mac each have their own planner, so delete it on both. We have nothing to delete, because we never get your planner.</p>
 <p>If you write to us, we use your message only to answer you and to fix the problem, and delete it when it's no longer needed for that.</p>
 
 <h2>Your rights</h2>
@@ -78,15 +75,15 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 
 <h2 id="age">Age, teenagers and parents</h2>
 <p>Inkplan is for people aged 13 and over. It isn't meant for younger children.</p>
-<p><strong>If you're under 18:</strong> what you write in Inkplan stays on your phone or computer, and the people who made the app can't read it. Ask a parent before you connect something, such as a calendar or a Mac.</p>
-<p><strong>For parents:</strong> the app works the same for everyone and asks about age only before connecting Claude. We don't get anyone's planner, name or age from the app. There are no ads, no purchases and no chat with other people in it, and it doesn't ask for the location. Claude can't be connected by anyone whose answer shows that they may be under 18.</p>
+<p><strong>If you're under 18:</strong> what you write in Inkplan stays on your phone or computer, and the people who made the app can't read it. Ask a parent before you connect something, such as a calendar.</p>
+<p><strong>For parents:</strong> the app works the same for everyone and never asks for an age. We don't get anyone's planner or name from the app. There are no ads, no purchases and no chat with other people in it, and it doesn't ask for the location.</p>
 <p>If your child wrote to us and you want the message deleted, write to us and we delete it.</p>
 
 <h2>Changes</h2>
 <p>If the app starts to handle data in another way, for example when accounts are added, we change this page and the date at the top before that version comes out, and tell you in the app.</p>
 
 <h2>Contact</h2>
-<p>Questions about privacy: <a href="https://github.com/valeri9/Inkplan/issues">write to us on GitHub</a>. Everyone can read what you write there, so please leave out anything private. If you're under 18, you can ask a parent to write for you.</p>
+<p>Questions about privacy: <a href="mailto:vallko.business@gmail.com">vallko.business@gmail.com</a></p>
 </main>
 </body>
 </html>
